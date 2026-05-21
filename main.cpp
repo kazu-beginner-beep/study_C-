@@ -1,26 +1,19 @@
 #include <iostream>
 
 int main() {
-    // ① 整数を入れる箱「a」と「b」、そして結果を入れる「sum（合計）」を用意する
 
-    double a;
-    double b;
+    double number;
+   
+    std::cout << "数字を入力してください: ";
+    std::cin >> number; 
+
+    if("0 < number"){
+        std::cout << "入力された数字は正の数です。" << std::endl;
+    } else if("number < 0"){
+        std::cout << "入力された数字は負の数です。" << std::endl;
+    } else {
+        std::cout << "入力された数字はゼロです。" << std::endl;
+    }
     
-
-
-    std::cout << "1つ目の数字を入力してください: ";
-    std::cin >> a; // 入力された数字を箱 a に流し込む
-
-    std::cout << "2つ目の数字を入力してください: ";
-    std::cin >> b; // 入力された数字を箱 b に流し込む
-
-
-    
-    
-
-    // ③ 計算結果を画面に表示する
-    std::cout << "計算結果: " << a << " / " << b << " = " << (a / b) << std::endl;
-
-
     return 0;
 }
